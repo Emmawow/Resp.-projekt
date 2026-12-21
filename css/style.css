@@ -209,3 +209,9 @@ body {
 
 .skip-link {
 }
+@media (min-width: 768px) {
+  .site-cards {
+    gap: 24px;
+  }
+  /*Lägg till responsivitet för headern*/
+}
