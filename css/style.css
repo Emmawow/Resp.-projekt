@@ -1,1 +1,189 @@
 /*drag 2*/
+body {
+  background-color: #202136;
+  color: #fbf5ef;
+  font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
+}
+.event-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+
+.event-card__subtitle {
+  font-size: 1.75rem;
+  color: #c69fa5;
+  text-align: center;
+}
+
+.event-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.form-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+
+.form-card__subtitle {
+  font-size: 1.75rem;
+  color: #c69fa5;
+  text-align: center;
+}
+
+.form-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.group-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+
+.group-card__subtitle {
+  font-size: 1.75rem;
+  color: #c69fa5;
+  text-align: center;
+}
+
+.group-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.main-nav {
+  background-image: url("../images/the-end-banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 200px;
+  display: flex; /*flexbox*/
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 3px 3px #272744; /* Liten skugga för att avskilja nav från resterande */
+}
+
+.main-nav__item {
+  list-style: none;
+}
+
+.main-nav__link {
+  display: inline-block;
+  color: #fbf5ef;
+  background-color: #272744;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 3px 3px #292929; /* Liten skugga för att avskilja nav från resterande */
+  border: 1px solid lightblue;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.main-nav__list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  list-style: none;
+  width: 100%;
+}
+.main-nav__link--active {
+  /*Modifier som visar vilken aktiv sida man är på*/
+  border: 5px solid lightblue;
+}
+.main-nav__link:hover,
+.main-nav__link:focus-visible {
+  background-color: #c69fa5;
+  color: #272744;
+  border: 1px solid #f2d3ab;
+  transform: translateY(
+    -3px
+  ); /*gör så att länken flyttas upp lite när man håller musen över den*/
+}
+
+.minigame-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+
+.minigame-card__subtitle {
+  font-size: 1.75rem;
+  color: #c69fa5;
+  text-align: center;
+}
+
+.minigame-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.server-card {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+}
+.server-card__subtitle {
+  font-size: 1.75rem;
+  color: #c69fa5;
+  text-align: center;
+}
+.server-card__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.page-header {
+  color: #c69fa5;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  color: #c69fa5;
+  text-align: center;
+}
+
+.site-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.site-footer {
+  background-color: #272744;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+.site-footer__text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #f2d3ab;
+  text-align: center;
+}
+
+.skip-link {
+}
