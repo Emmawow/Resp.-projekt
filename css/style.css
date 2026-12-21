@@ -1,7 +1,4 @@
 /*drag 2*/
-main,
-.site-footer {
-  margin-left: 240px; /* sidopanelens bredd + lite luft */
 @font-face {
   font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
   src: url(MinecraftSeven.ttf);
@@ -10,6 +7,11 @@ main,
 @font-face {
   font-family: uacari-regular;
   src: url(UacariLegacy-Bold.ttf);
+}
+
+main,
+.site-footer {
+  margin-left: 240px; /* sidopanelens bredd + lite luft */
 }
 
 body {
