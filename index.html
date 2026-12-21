@@ -1,16 +1,42 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Välkommen till grupp 27:s projektuppgift för kursen GIK32J! Detta är en fiktiv Minecraft server-sida."
+    />
+    <title>Grupp 27 - Miemel Pixel</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <script src="js/main.js" defer></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Välkommen till grupp 27:s projektuppgift för kursen GIK32J! Detta är en fiktiv Minecraft server-sida.">
-  <title>Grupp 27 - Miemel Pixel</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-  <script src="js/main.js" defer></script>
-</head>
+  <body>
+    <!-- Navigationsmeny -->
+    <header class="page-header">
+      <a class="skip-link" href="#main">Hoppa till innehåll!</a>
+      <!-- Skip-länk för repetitivt innehåll -->
+      <nav class="main-nav">
+        <ul class="main-nav__list">
+          <!-- CSS-kopplade klasser benämnda efter BEM -->
+          <li class="main-nav__item">
+            <a class="main-nav__link" href="#about">Om oss</a>
+            <!-- Hoppar till motsvarande ID på samma sida -->
+          </li>
+          <li>
+            <a class="main-nav__link" href="#minigames">Minigames</a>
+          </li>
+          <li>
+            <a class="main-nav__link" href="#events">Events</a>
+          </li>
+          <li>
+            <a class="main-nav__link" href="#form">Intresseformulär</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
 
 <body>
   <!-- Navigationsmeny -->
@@ -37,57 +63,33 @@
     </nav>
   </header>
 
-  <main id="main"> <!-- Motsvarande ID för navigation -->
-    <h1 class="page-title">Miemel Pixel</h1>
-    <section class="site-cards">
+        <!-- MINIGAMES -->
+        <article class="minigame-card" id="minigames">
+          <h2 class="minigame-card__subtitle">Minigames</h2>
+          <p class="minigame-card__text">FILLER TEXT; WIP</p>
+        </article>
 
-      <!-- SERVER -->
-      <article class="server-card" id="server">
-        <h2 class="server-card__subtitle">Om servern</h2>
-        <p class="server-card__text">
-          Vi är en grupp som tillsammans har startat servern Miemel Pixel! Vi
-          har jobbat tillsammans sedan 2018 då vi träffades när vi arbetade
-          med administrations roller på Hypixel. Sedan dess har vi arbetat hårt för att skapa en trevlig och välkomnande
-          online miljö för olika Minecraft spelare.
-        </p>
-        <p class="server-card__text">Miemel Pixel är en SMP där alla personer får vara med. Vi anordnar event som
-          hungerspel och byggtävlingar där vinnaren kan vinna priser som värdefulla items, presentkort eller roller!
-          Våran community växer varje dag och med ett engagerad admin- och moderator-team samt underbara spelare har vi
-          skapat en öppen community med rum för att vara vem som helst.</p>
-      </article>
+        <!-- EVENTS -->
+        <article class="event-card" id="events">
+          <h2 class="event-card__subtitle">Pågående events</h2>
+          <p class="event-card__text">FILLER TEXT; WIP</p>
+        </article>
 
-      <!-- ABOUT -->
-      <article class="group-card" id="about">
-        <h2 class="group-card__subtitle">Om teamet</h2>
-        <p class="group-card__text">WIP; OM ALLA PERSONER</p>
-      </article>
+        <!-- FORM -->
+        <article class="form-card" id="form">
+          <h2 class="form-card__subtitle">Intresseformulär</h2>
+          <p class="form-card__text">FILLER TEXT; WIP</p>
+        </article>
+      </section>
+    </main>
 
-      <!-- MINIGAMES -->
-      <article class="minigame-card" id="minigames">
-        <h2 class="minigame-card__subtitle">Minigames</h2>
-        <p class="minigame-card__text">FILLER TEXT; WIP</p>
-      </article>
-
-      <!-- EVENTS -->
-      <article class="event-card" id="events">
-        <h2 class="event-card__subtitle">Pågående events</h2>
-        <p class="event-card__text">FILLER TEXT; WIP</p>
-      </article>
-
-      <!-- FORM -->
-      <article class="form-card" id="form">
-        <h2 class="form-card__subtitle">Intresseformulär</h2>
-        <p class="form-card__text">FILLER TEXT; WIP</p>
-      </article>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p class="site-footer__text">Tack för ditt besök!</p>
-    <p class="site-footer__text">Detta är en fiktionell sida skapad för en uppgift. Miemel Pixel finns inte och texten
-      bör inte tas på allvar.</p>
-  </footer>
-</body>
-
+    <footer class="site-footer">
+      <p class="site-footer__text">Tack för ditt besök!</p>
+      <p class="site-footer__text">
+        Detta är en fiktionell sida skapad för en uppgift. Miemel Pixel finns
+        inte och texten bör inte tas på allvar.
+      </p>
+    </footer>
+  </body>
 </html>
 <!--drag 1-->
