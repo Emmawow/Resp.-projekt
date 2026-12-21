@@ -2,6 +2,14 @@
 main,
 .site-footer {
   margin-left: 240px; /* sidopanelens bredd + lite luft */
+@font-face {
+  font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
+  src: url(MinecraftSeven.ttf);
+}
+
+@font-face {
+  font-family: uacari-regular;
+  src: url(UacariLegacy-Bold.ttf);
 }
 
 body {
@@ -9,6 +17,14 @@ body {
   color: #fbf5ef;
   font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
 }
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: minecraft-seven, sans-serif;
+}
+
 .event-card {
   background-color: #2d3052;
   padding: 1rem;
@@ -55,6 +71,25 @@ body {
   border-radius: 10px;
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
+}
+
+.group-card__intro {
+}
+
+.group-card__person {
+}
+
+/* WIP - skin-bilderna på index sidan */
+.group-card__skin {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+  width: 150px;
+}
+
+.group-card__question {
 }
 
 .group-card__subtitle {
