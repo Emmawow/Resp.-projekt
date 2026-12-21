@@ -8,6 +8,10 @@
   font-family: uacari-regular;
   src: url(UacariLegacy-Bold.ttf);
 }
+main,
+.site-footer {
+  margin-left: 220px; /* sidopanelens bredd + lite mellanrum */
+}
 
 main,
 .site-footer {
@@ -25,6 +29,7 @@ h2,
 h3,
 h4 {
   font-family: minecraft-seven, sans-serif;
+  color: #c69fa5;
 }
 
 .event-card {
@@ -76,9 +81,17 @@ h4 {
 }
 
 .group-card__intro {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
 }
 
 .group-card__person {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+  border: 2px solid #4c537d;
+  border-radius: 10px;
 }
 
 /* WIP - skin-bilderna på index sidan */
@@ -89,6 +102,11 @@ h4 {
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
   width: 150px;
+}
+.group-card__username {
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
 }
 
 .group-card__question {
@@ -245,4 +263,10 @@ h4 {
 }
 
 .skip-link {
+}
+@media (min-width: 768px) {
+  .site-cards {
+    gap: 24px;
+  }
+  /*Lägg till responsivitet för headern*/
 }
