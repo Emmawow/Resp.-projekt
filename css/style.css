@@ -52,6 +52,16 @@ body {
   border: 2px solid #4c537d;
 }
 
+/* WIP - skin-bilderna på index sidan */
+.group-card__skin {
+  background-color: #2d3052;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border: 2px solid #4c537d;
+  width: 150px;
+}
+
 .group-card__subtitle {
   font-size: 1.75rem;
   color: #c69fa5;
