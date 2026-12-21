@@ -52,6 +52,12 @@ body {
   border: 2px solid #4c537d;
 }
 
+.group-card__intro {
+}
+
+.group-card__person {
+}
+
 /* WIP - skin-bilderna på index sidan */
 .group-card__skin {
   background-color: #2d3052;
@@ -60,6 +66,9 @@ body {
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
   width: 150px;
+}
+
+.group-card__question {
 }
 
 .group-card__subtitle {
