@@ -1,9 +1,27 @@
 /*drag 2*/
+@font-face {
+  font-family: minecraft-seven; /*Font gjord av Patrick Griffin*/
+  src: url(MinecraftSeven.ttf);
+}
+
+@font-face {
+  font-family: uacari-regular;
+  src: url(UacariLegacy-Bold.ttf);
+}
+
 body {
   background-color: #202136;
   color: #fbf5ef;
   font-family: uacari-regular, sans-serif; /*Stylade fonts med fallbacks*/
 }
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: minecraft-seven, sans-serif;
+}
+
 .event-card {
   background-color: #2d3052;
   padding: 1rem;
