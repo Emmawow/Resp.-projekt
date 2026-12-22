@@ -345,6 +345,13 @@ h4 {
   color: #f2d3ab;
   text-align: center;
 }
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+.skip-link:focus {
+  position: static;
+}
 
 /*Media query för datorer*/
 @media (min-width: 768px) {
