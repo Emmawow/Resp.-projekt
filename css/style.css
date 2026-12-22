@@ -209,12 +209,14 @@ h4 {
   ); /*gör så att länken flyttas upp lite när man håller musen över den*/
 }
 
+/* MINIGAMES */
 .minigame-card {
   background-color: #2d3052;
   padding: 1rem;
   border-radius: 10px;
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
+  min-width: 0;
 }
 
 .minigame-card__subtitle {
@@ -227,6 +229,55 @@ h4 {
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
+}
+
+.carousel {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.carousel__track {
+  display: flex; /* lägger spelen på rad */
+  margin: 0;
+  padding: 0 0 1rem;
+  list-style: none;
+  overflow-x: auto; /* ger scrollbaren */
+  scroll-snap-type: x mandatory; /* stannar på ett spel i taget */
+  scrollbar-color: #c69fa5 #272744; /* scrollbar i era färger */
+}
+
+.carousel__track:focus-visible {
+  outline: 3px solid #f2d3ab;
+  outline-offset: 3px;
+}
+
+.carousel__slide {
+  flex: 0 0 85%; /* nästa spel sticker fram lite */
+  box-sizing: border-box;
+  padding: 1rem;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.carousel__image {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 2px solid #4c537d;
+  border-radius: 10px;
+}
+
+.carousel__title {
+  margin: 1rem 0 0;
+  font-size: 1.25rem;
+}
+
+.carousel__text {
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .server-card {
