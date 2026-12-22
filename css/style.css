@@ -73,20 +73,38 @@ h4 {
 }
 
 .group-card {
+  display: grid;
   background-color: #2d3052;
   padding: 1rem;
   border-radius: 10px;
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
 }
+.group-card__people {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
 
 .group-card__intro {
+  margin: 0 0 0.5rem;
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
 }
+.group-card__figure {
+  margin: 0 0 1rem; /* tar bort webbläsarens standardmarginal på figure */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
 .group-card__person {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem;
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
@@ -96,12 +114,12 @@ h4 {
 
 /* WIP - skin-bilderna på index sidan */
 .group-card__skin {
-  background-color: #2d3052;
-  padding: 1rem;
-  border-radius: 10px;
-  margin-bottom: 1rem;
-  border: 2px solid #4c537d;
+  box-sizing: border-box;
   width: 150px;
+  padding: 1rem;
+  background-color: #2d3052;
+  border: 2px solid #4c537d;
+  border-radius: 10px;
 }
 .group-card__username {
   font-size: 1rem;
@@ -110,6 +128,8 @@ h4 {
 }
 
 .group-card__question {
+  margin: 0.5rem 0 0;
+  color: #c69fa5;
 }
 
 .group-card__subtitle {
