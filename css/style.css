@@ -67,6 +67,26 @@ h4 {
   text-align: center;
 }
 
+.form-card__application{
+
+}
+
+.form-card__error{
+
+}
+
+.form-card__button{
+
+}
+
+.form-card__message{
+
+}
+
+.form-card__confirmation{
+  
+}
+
 .group-card {
   display: grid;
   background-color: #2d3052;
