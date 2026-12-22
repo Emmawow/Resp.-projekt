@@ -164,7 +164,48 @@
         <!-- FORM -->
         <article class="form-card" id="form">
           <h2 class="form-card__subtitle">Intresseformulär</h2>
-          <p class="form-card__text">FILLER TEXT; WIP</p>
+          <p class="form-card__text">Alla fält är obligatoriska</p>
+          <form class="form-card__application" id="application-form" action="backend/api.php" method="post" data-js-action="submit-form">
+            <label for="username">Minecraft användarnamn:</label>
+            <input type="text" id="username" name="username" placeholder="T.ex. Steve000" aria-describedby="username-error" required>
+            <p id="username-error" class="form-card__error" role="alert"></p>
+
+            <label for="first-name">Förnamn:</label>
+            <input type="text" id="first-name" name="first_name" autocomplete="given-name" placeholder="T.ex. Notch" aria-describedby="first-name-error" required>
+            <p id="first-name-error" class="form-card__error" role="alert"></p>
+
+            <label for="age">Ålder:</label>
+            <input type="number" id="age" name="age" min="1" max="99" placeholder="T.ex. 24" aria-describedby="age-error" required>
+            <p id="age-error" class="form-card__error" role="alert"></p>
+
+            <label for="email">E-post:</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="exempel@domain.com" aria-describedby="email-error" required>
+            <p id="email-error" class="form-card__error" role="alert"></p>
+
+            <label for="playstyle">Vad är dina intressen i Minecraft?</label>
+            <select id="playstyle" name="playstyle" required>
+              <option value="explore">Utforska och äventyra</option>
+              <option value="build">Bygga och designa</option>
+              <option value="redstone">Redstone och farmar</option>
+              <option value="social">Umgås och sammarbeta med andra</option>
+              <option value="minigames">Minigames och aktiviteter</option>
+            </select>
+
+            <label for="motivation">Berätta kort varför du vill gå med i vår SMP:</label>
+            <textarea id="motivation" name="motivation" rows="4" placeholder="Kortfattat skriv lite om dig själv och hur du vill bidra till gemenskapen..." aria-describedby="motivation-error" required></textarea>
+            <p id="motivation-error" class="form-card__error" role="alert"></p>
+
+            <fieldset>
+              <legend>Godkänner du serverns regler om respekt och allas lika värde?</legend>
+              <input type="radio" id="rules-yes" name="rules" value="yes" required>
+              <label for="rules-yes">Ja</label>
+              <input type="radio" id="rules-no" name="rules" value="no" required>
+              <label for="rules-no">Nej</label>
+            </fieldset>
+
+            <button class="form-card__button" type="submit">Skicka intresseanmälan</button>
+            <p data-js-target="form-message" class="form-card__message" role="status"></p>
+          </form>
         </article>
       </section>
     </main>
