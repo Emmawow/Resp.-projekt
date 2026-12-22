@@ -64,7 +64,10 @@ h4 {
 }
 
 .form-card__application{
-
+  display: grid;
+  gap: 0.10rem;
+  max-width: 600px;
+  margin: 0 auto;
 }
 
 .form-card__error{
@@ -72,7 +75,16 @@ h4 {
 }
 
 .form-card__button{
-
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.25rem;
+  font-family: minecraft-seven, sans-serif;
+  font-size: 1rem;
+  color: #fbf5ef;
+  background-color: #272744;
+  border: 2px solid #c69fa5;
+  border-radius: 5px;
+  box-shadow: 3px 3px #202136;
+  cursor: pointer;
 }
 
 .form-card__message{
