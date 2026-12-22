@@ -13,11 +13,6 @@ main,
   margin-left: 220px; /* sidopanelens bredd + lite mellanrum */
 }
 
-main,
-.site-footer {
-  margin-left: 240px; /* sidopanelens bredd + lite luft */
-}
-
 body {
   background-color: #202136;
   color: #fbf5ef;
@@ -132,7 +127,6 @@ h4 {
   border-radius: 10px;
 }
 
-/* WIP - skin-bilderna på index sidan */
 .group-card__skin {
   box-sizing: border-box;
   width: 150px;
@@ -169,7 +163,7 @@ h4 {
   top: 0;
   left: 0;
   width: 220px;
-  height: 100vh;
+  height: 100%;
   padding: 10px;
   box-sizing: border-box;
   z-index: 100;
@@ -215,11 +209,11 @@ h4 {
   display: flex;
   flex-direction: column;
   align-items: stretch; /* alla li blir lika breda */
-  gap: 60px;
   width: 100%;
   padding: 0 10px;
   box-sizing: border-box;
   list-style: none;
+  gap: 40px;
 }
 .main-nav__link--active {
   /*Modifier som visar vilken aktiv sida man är på*/
@@ -235,12 +229,14 @@ h4 {
   ); /*gör så att länken flyttas upp lite när man håller musen över den*/
 }
 
+/* MINIGAMES */
 .minigame-card {
   background-color: #2d3052;
   padding: 1rem;
   border-radius: 10px;
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
+  min-width: 0;
 }
 
 .minigame-card__subtitle {
@@ -253,6 +249,55 @@ h4 {
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
+}
+
+.carousel {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.carousel__track {
+  display: flex; /* lägger spelen på rad */
+  margin: 0;
+  padding: 0 0 1rem;
+  list-style: none;
+  overflow-x: auto; /* ger scrollbaren */
+  scroll-snap-type: x mandatory; /* stannar på ett spel i taget */
+  scrollbar-color: #c69fa5 #272744; /* scrollbar i era färger */
+}
+
+.carousel__track:focus-visible {
+  outline: 3px solid #f2d3ab;
+  outline-offset: 3px;
+}
+
+.carousel__slide {
+  flex: 0 0 85%; /* nästa spel sticker fram lite */
+  box-sizing: border-box;
+  padding: 1rem;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.carousel__image {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 2px solid #4c537d;
+  border-radius: 10px;
+}
+
+.carousel__title {
+  margin: 1rem 0 0;
+  font-size: 1.25rem;
+}
+
+.carousel__text {
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .server-card {
@@ -277,13 +322,13 @@ h4 {
   font-size: 2.5rem;
   color: #c69fa5;
   text-align: center;
-  margin: 60px;
+  margin: 40px;
 }
 
 .site-cards {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 1rem;
+  gap: 24px;
 }
 
 .site-footer {
@@ -302,11 +347,9 @@ h4 {
   text-align: center;
 }
 
-.skip-link {
-}
-@media (min-width: 768px) {
-  .site-cards {
-    gap: 24px;
+/*Media query för datorer*/
+@media (min-width: 1280px) {
+  .main-nav__list {
+    gap: 50px;
   }
-  /*Lägg till responsivitet för headern*/
 }
