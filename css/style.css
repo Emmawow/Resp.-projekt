@@ -25,10 +25,10 @@ h4 {
 
 .event-card {
   background-color: #2d3052;
-  padding: 1rem;
   border-radius: 10px;
   margin-bottom: 1rem;
   border: 2px solid #4c537d;
+  display: grid;
 }
 
 .event-card__subtitle {
@@ -41,6 +41,20 @@ h4 {
   font-size: 1rem;
   line-height: 1.6;
   text-align: center;
+}
+.event__image {
+  width: 100%; /* fyller sin kolumn i stället för 45% av något */
+  max-height: 300px;
+  height: auto;
+  border-radius: 10px;
+}
+.event-card__game {
+  text-align: center;
+}
+.event-card__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
+  gap: 1rem;
 }
 
 .form-card {
@@ -70,8 +84,7 @@ h4 {
   margin: 0 auto;
 }
 
-.form-card__error{
-
+.form-card__error {
 }
 
 .form-card__button{
@@ -87,12 +100,10 @@ h4 {
   cursor: pointer;
 }
 
-.form-card__message{
-
+.form-card__message {
 }
 
-.form-card__confirmation{
-  
+.form-card__confirmation {
 }
 
 .group-card {
