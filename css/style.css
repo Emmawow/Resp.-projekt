@@ -13,6 +13,11 @@ main,
   margin-left: 220px; /* sidopanelens bredd + lite mellanrum */
 }
 
+main,
+.site-footer {
+  margin-left: 240px; /* sidopanelens bredd + lite luft */
+}
+
 body {
   background-color: #202136;
   color: #fbf5ef;
